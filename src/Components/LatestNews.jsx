@@ -8,10 +8,9 @@ const LatestNews = () => {
             <p className='text-base-100 bg-secondary px-3 py-2'>Latest</p>
 
             <Marquee className='flex gap-5' pauseOnHover={true}>
-                <p className='font-bold'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore, accusantium.</p>
-                <p className='font-bold'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore, accusantium.</p>
-                <p className='font-bold'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore, accusantium.</p>
-                <p className='font-bold'>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempore, accusantium.</p>
+                {
+
+                }
             </Marquee>
             
         </div>

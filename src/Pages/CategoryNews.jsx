@@ -32,6 +32,7 @@ const CategoryNews = () => {
             categoryNews.map(news=> <NewsCard key={news.id} news={news}></NewsCard>)
         }
     </div>
+    
   </div>;
 };
 
